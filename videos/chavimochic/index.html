@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Así funciona: Chavimochic</title>
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face{font-family:'Outfit';font-weight:400;src:url('assets/fonts/Outfit-400.ttf')}
+      @font-face{font-family:'Outfit';font-weight:600;src:url('assets/fonts/Outfit-600.ttf')}
+      @font-face{font-family:'Outfit';font-weight:700;src:url('assets/fonts/Outfit-700.ttf')}
+      *{margin:0;padding:0;box-sizing:border-box}
+      html,body{width:1920px;height:1080px;overflow:hidden;background:#DCE8E4}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="195.6333" data-width="1920" data-height="1080">
+      <div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="11.3667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="11.3667" data-duration="4.5667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" data-variable-values='{"episodio":"Chavimochic: el río que cruza el desierto","acento":"#0F86AE"}'></div>
+      <div id="mapa" data-composition-id="mapa" data-composition-src="compositions/mapa.html" data-start="15.9333" data-duration="32.8333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="corte" data-composition-id="corte" data-composition-src="compositions/corte.html" data-start="48.7667" data-duration="42.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="historia" data-composition-id="historia" data-composition-src="compositions/historia.html" data-start="91.4667" data-duration="17.4667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="impacto" data-composition-id="impacto" data-composition-src="compositions/impacto.html" data-start="108.9333" data-duration="22" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="presa" data-composition-id="presa" data-composition-src="compositions/presa.html" data-start="130.9333" data-duration="38.1667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="169.1" data-duration="26.5333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="voz-01" class="clip" src="assets/voz/01.wav" data-start="0.7" data-duration="9.56" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-02" class="clip" src="assets/voz/02.wav" data-start="12.42" data-duration="1.21" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-03a" class="clip" src="assets/voz/03a.wav" data-start="16.83" data-duration="6.28" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-03b" class="clip" src="assets/voz/03b.wav" data-start="23.66" data-duration="11.69" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-04" class="clip" src="assets/voz/04.wav" data-start="35.95" data-duration="11.68" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-05" class="clip" src="assets/voz/05.wav" data-start="49.27" data-duration="9.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-06" class="clip" src="assets/voz/06.wav" data-start="59.85" data-duration="6.9" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-07" class="clip" src="assets/voz/07.wav" data-start="67.45" data-duration="9.94" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-08" class="clip" src="assets/voz/08.wav" data-start="78.09" data-duration="12.38" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-09" class="clip" src="assets/voz/09.wav" data-start="92.07" data-duration="15.86" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-10" class="clip" src="assets/voz/10.wav" data-start="109.43" data-duration="12.97" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-11" class="clip" src="assets/voz/11.wav" data-start="123.1" data-duration="6.7" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-12" class="clip" src="assets/voz/12.wav" data-start="131.43" data-duration="14.12" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-13a" class="clip" src="assets/voz/13a.wav" data-start="146.35" data-duration="6.84" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-13b" class="clip" src="assets/voz/13b.wav" data-start="153.79" data-duration="13.89" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-14" class="clip" src="assets/voz/14.wav" data-start="169.6" data-duration="6.37" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-15a" class="clip" src="assets/voz/15a.wav" data-start="176.87" data-duration="9.18" data-track-index="2" data-volume="1"></audio>
+      <audio id="voz-15b" class="clip" src="assets/voz/15b.wav" data-start="186.55" data-duration="5.46" data-track-index="2" data-volume="1"></audio>
+      <audio id="fx-1-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="10.69" data-duration="1.2" data-track-index="3" data-volume="0.32"></audio>
+      <audio id="fx-2-chime" class="clip" src="assets/sfx/chime.mp3" data-start="12.35" data-duration="2.5" data-track-index="3" data-volume="0.3"></audio>
+      <audio id="fx-3-whoosh-short" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="15.85" data-duration="0.57" data-track-index="3" data-volume="0.28"></audio>
+      <audio id="fx-4-pop" class="clip" src="assets/sfx/pop.mp3" data-start="44.36" data-duration="0.72" data-track-index="3" data-volume="0.22"></audio>
+      <audio id="fx-5-pop" class="clip" src="assets/sfx/pop.mp3" data-start="45.21" data-duration="0.72" data-track-index="3" data-volume="0.22"></audio>
+      <audio id="fx-6-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="48.29" data-duration="1.2" data-track-index="3" data-volume="0.28"></audio>
+      <audio id="fx-7-whoosh-short" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="53.83" data-duration="0.57" data-track-index="3" data-volume="0.2"></audio>
+      <audio id="fx-8-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="91.24" data-duration="1.2" data-track-index="3" data-volume="0.22"></audio>
+      <audio id="fx-9-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="108.45" data-duration="1.2" data-track-index="3" data-volume="0.28"></audio>
+      <audio id="fx-10-pop" class="clip" src="assets/sfx/pop.mp3" data-start="112.85" data-duration="0.72" data-track-index="3" data-volume="0.25"></audio>
+      <audio id="fx-11-whoosh-short" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="122.67" data-duration="0.57" data-track-index="3" data-volume="0.25"></audio>
+      <audio id="fx-12-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="139.18" data-duration="1.2" data-track-index="3" data-volume="0.26"></audio>
+      <audio id="fx-13-pop" class="clip" src="assets/sfx/pop.mp3" data-start="153.97" data-duration="0.72" data-track-index="3" data-volume="0.24"></audio>
+      <audio id="fx-14-pop" class="clip" src="assets/sfx/pop.mp3" data-start="161.34" data-duration="0.72" data-track-index="3" data-volume="0.24"></audio>
+      <audio id="fx-15-pop" class="clip" src="assets/sfx/pop.mp3" data-start="165.38" data-duration="0.72" data-track-index="3" data-volume="0.24"></audio>
+      <audio id="fx-16-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="177.14" data-duration="1.2" data-track-index="3" data-volume="0.22"></audio>
+      <audio id="fx-17-whoosh" class="clip" src="assets/sfx/whoosh.mp3" data-start="190.28" data-duration="1.2" data-track-index="3" data-volume="0.3"></audio>
+      <audio id="fx-18-chime" class="clip" src="assets/sfx/chime.mp3" data-start="191.29" data-duration="2.5" data-track-index="3" data-volume="0.28"></audio>
+      <audio id="musica-gancho" class="clip" src="assets/musica/cama.wav" data-start="0" data-duration="11.67" data-track-index="4" data-volume="0.16" data-fade-in="0.6" data-fade-out="0.5"></audio>
+      <audio id="musica-intro" class="clip" src="assets/musica/intro.wav" data-start="11.32" data-duration="4.97" data-track-index="5" data-volume="0.42" data-fade-in="0.05" data-fade-out="0.9"></audio>
+      <audio id="musica-cama" class="clip" src="assets/musica/cama.wav" data-start="15.63" data-duration="180" data-track-index="4" data-volume="0.16" data-media-start="12" data-fade-in="1" data-fade-out="2.6"></audio>
+    </div>
+    <script>
+      window.__timelines=window.__timelines||{};
+      window.__timelines["main"]=gsap.timeline({paused:true});
+    </script>
+  </body>
+</html>
