@@ -13,10 +13,10 @@
 #capa{position:absolute;inset:0;background:#DCE8E4}
 #p1{left:1010px;top:96px;font-size:124px}#p2{left:1016px;top:360px;font-size:54px}
 .e{left:70px;top:96px;font-size:76px}
-#q1{left:1010px;top:96px;font-size:230px}#q2{left:1020px;top:336px;font-size:60px}
+#q1{left:1010px;top:96px;font-size:230px}#q2{left:1020px;top:336px;font-size:52px}
 .f{left:1100px;font-size:80px}.fd{left:1102px;font-size:46px;font-weight:400}
 #f1{top:96px}#g1{top:186px}#f2{top:306px}#g2{top:396px}#f3{top:516px}#g3{top:606px}</style>
-<div id="root" data-composition-id="presa" data-width="1920" data-height="1080" data-duration="38.1667">
+<div id="root" data-composition-id="presa" data-width="1920" data-height="1080" data-duration="31.7667">
 <div id="cam" style="position:absolute;inset:0;background:#9CC9D3"><svg class="lienzo" id="lienzo" viewBox="0 0 1920 1080" data-layout-ignore>
 <path id="tierra" d="M1047 1440L1042 1435L1040 1425L1044 1412L1049 1404L1049 1384L1025 1363L1005 1340L1003 1326L992 1315L987 1304L981 1298L974 1285L963 1275L961 1256L965 1238L954 1232L950 1222L952 1213L946 1204L941 1189L948 1181L954 1174L950 1163L941 1163L928 1154L926 1137L928 1127L932 1122L937 1118L930 1115L924 1108L919 1105L915 1098L908 1094L900 1095L895 1099L880 1083L880 1077L878 1070L873 1066L869 1061L873 1057L880 1053L886 1051L891 1039L891 1027L886 1012L875 1005L862 1001L853 1005L849 1008L847 1013L849 1018L849 1026L853 1038L851 1045L845 1043L838 1027L825 1013L816 1004L816 998L814 993L818 991L827 994L842 999L845 993L849 986L849 974L842 959L836 950L829 942L820 942L809 943L803 939L798 930L798 919L803 909L805 903L801 898L785 892L785 885L790 887L794 883L794 869L790 854L785 844L779 831L774 822L766 811L752 794L724 756L724 751L724 744L728 739L737 734L737 716L735 703L737 693L733 677L726 653L708 628L689 604L665 581L651 570L632 563L623 556L616 546L618 539L625 539L629 541L636 536L640 522L638 510L601 455L601 441L585 420L588 412L568 389L504 333L504 318L467 293L397 240L366 204L346 176L337 149L309 116L300 109L296 103L298 98L307 95L313 89L313 77L307 62L285 27L241 -34L223 -54L223 -68L219 -80L221 -86L228 -92L230 -101L223 -119L217 -135L217 -146L206 -175L186 -196L162 -220L155 -230L157 -242L159 -259L148 -274L-200 -260L2300 -260L2300 1500L1000 1500Z" fill="#E6B878"/>
 <path d="M2300 -260L1350 -260C1250 0 1130 200 1150 380S1010 560 1120 720S1200 1000 1330 1500L2300 1500Z" fill="#D39A58" opacity=".45"/>
@@ -36,7 +36,7 @@
 <clipPath id="hecho"><rect id="tapa" x="400" y="300" width="800" height="700"/></clipPath>
 <clipPath id="cuerpo"><path d="M700 330H780L1010 880H520Z"/></clipPath><g clip-path="url(#hecho)"><path d="M700 330H780L1010 880H520Z" fill="#8D9895"/><g clip-path="url(#cuerpo)" stroke="#C3C8C4" stroke-width="5"><path d="M400 430H1200"/><path d="M400 530H1200"/><path d="M400 630H1200"/><path d="M400 730H1200"/><path d="M400 810H1200"/></g></g>
 <path id="hilo" pathLength="100" d="M1062 138V560" fill="none" stroke="#18323D" stroke-width="6"/><circle class="nudo" cx="1062" cy="138" r="15" fill="#0F86AE" stroke="#0F86AE" stroke-width="6"/><circle class="nudo" cx="1062" cy="348" r="15" fill="#DCE8E4" stroke="#18323D" stroke-width="6"/><circle class="nudo" cx="1062" cy="558" r="15" fill="#DCE8E4" stroke="#18323D" stroke-width="6"/></svg>
-<div id="p1" class="t">Presa<br>Palo Redondo</div><div id="p2" class="s">366 millones de m³</div>
+<div id="p1" class="t">Presa<br>Palo Redondo</div><div id="p2" class="s">Capacidad: 366 millones de m³</div>
 <div id="e1" class="s e agua">Cuando sobra</div><div id="e2" class="s e">Cuando falta</div>
 <div id="q1" class="t">70 %</div><div id="q2" class="s">construido, en pausa desde 2016</div>
 <div id="f1" class="t f">20 dic 2026</div><div id="g1" class="s fd">Se firma el contrato</div>
@@ -46,7 +46,7 @@
 <script>
 (function(){
 const tl=gsap.timeline({paused:true});
-const D=38.1667;
+const D=31.7667;
 const $$=s=>[...document.querySelectorAll('[data-composition-id="presa"] '+s)];
 const $=s=>$$(s)[0];
 // ap: aparece enfocando · des: sale · cort: se descubre de izquierda a derecha
@@ -54,30 +54,30 @@ const ap=(s,t,d=.45)=>tl.fromTo($$(s),{opacity:0,filter:'blur(10px)'},{opacity:1
 const des=(s,t,d=.3)=>tl.to($$(s),{opacity:0,filter:'blur(8px)',duration:d,ease:'power2.in'},t);
 const cort=(s,t,d=.8)=>tl.fromTo($$(s),{clipPath:'inset(-10% 105% -20% 0%)'},{clipPath:'inset(-10% -5% -20% 0%)',duration:d,ease:'expo.out'},t);
 tl.set($$('#cA, #cB'),{stroke:'#0F86AE'},0);tl.set($$('#v-chicama, #cC'),{opacity:0},0);
-cort('#m1',2.95);
-tl.fromTo($$('#cC'),{clipPath:'inset(100% -20% -20% -20%)',opacity:1},{clipPath:'inset(-20% -20% -20% -20%)',opacity:1,duration:1.4,ease:'power2.inOut',immediateRender:false},5.04);
-tl.fromTo($$('#v1'),{scale:1,transformOrigin:'50% 50%'},{scale:1.35,duration:.5,ease:'back.out(1.6)'},6.59);
+cort('#m1',2.54);
+tl.fromTo($$('#cC'),{clipPath:'inset(100% -20% -20% -20%)',opacity:1},{clipPath:'inset(-20% -20% -20% -20%)',opacity:1,duration:1.4,ease:'power2.inOut',immediateRender:false},3.96);
+tl.fromTo($$('#v1'),{scale:1,transformOrigin:'50% 50%'},{scale:1.35,duration:.5,ease:'back.out(1.6)'},5.26);
 // el corte de la presa sube y tapa el mapa
-tl.fromTo($$('#capa'),{y:1090},{y:0,duration:.9,ease:'power3.inOut'},8.03);
-cort('#p1',8.98);
+tl.fromTo($$('#capa'),{y:1090},{y:0,duration:.9,ease:'power3.inOut'},6.35);
+cort('#p1',7.3);tl.set($$('#cam'),{opacity:0},7.3);
 tl.fromTo($$('#lago'),{y:900},{y:900,duration:.1},0);
 tl.fromTo($$('#ondal'),{x:0},{x:240,duration:D,ease:'none'},0);
-tl.to($$('#lago'),{y:400,duration:3.07,ease:'power1.inOut'},10.57);
-ap('#p2',10.97);
-ap('#e1',11.86);des('#e1',13.54,.2);ap('#e2',13.84);
-tl.to($$('#lago'),{y:640,duration:2.0,ease:'power1.inOut'},12.88);
-tl.fromTo($$('#salida'),{strokeDasharray:'0 130'},{strokeDasharray:'101 130',duration:1.0,ease:'power2.in'},12.88);
-tl.fromTo($$('.mata'),{scale:0,transformOrigin:'50% 100%'},{scale:1,transformOrigin:'50% 100%',duration:.6,ease:'back.out(1.3)',stagger:.12},13.38);
+tl.to($$('#lago'),{y:400,duration:2.3,ease:'power1.inOut'},8.64);
+ap('#p2',9.04);
+ap('#e1',9.56);des('#e1',10.84,.2);ap('#e2',11.14);
+tl.to($$('#lago'),{y:640,duration:2.0,ease:'power1.inOut'},10.4);
+tl.fromTo($$('#salida'),{strokeDasharray:'0 130'},{strokeDasharray:'101 130',duration:1.0,ease:'power2.in'},10.4);
+tl.fromTo($$('.mata'),{scale:0,transformOrigin:'50% 100%'},{scale:1,transformOrigin:'50% 100%',duration:.6,ease:'back.out(1.3)',stagger:.12},10.9);
 // realidad: sin agua y a medio construir
-des('#p1, #p2, #e2',15.02);
-tl.to($$('#lago'),{y:900,duration:.9,ease:'power2.in'},15.12);
-tl.to($$('#salida'),{opacity:0,duration:.5},15.22);
-tl.to($$('.mata'),{scale:0,duration:.5,ease:'power2.in',stagger:.05},15.22);
-tl.fromTo($$('#tapa'),{attr:{y:300}},{attr:{y:432},duration:.9,ease:'power3.inOut'},16.26);
-const q=20.05;
+des('#p1, #p2, #e2',12.21);
+tl.to($$('#lago'),{y:900,duration:.9,ease:'power2.in'},12.31);
+tl.to($$('#salida'),{opacity:0,duration:.5},12.41);
+tl.to($$('.mata'),{scale:0,duration:.5,ease:'power2.in',stagger:.05},12.41);
+tl.fromTo($$('#tapa'),{attr:{y:300}},{attr:{y:432},duration:.9,ease:'power3.inOut'},13.41);
+const q=16.41;
 cort('#q1',q);ap('#q2',q+.5);
-des('#q1, #q2',22.61);
-const f=[23.11,30.48,34.52];
+des('#q1, #q2',18.53);
+const f=[19.04,25.46,28.74];
 f.forEach((t,i)=>{cort('#f'+(i+1),t);ap('#g'+(i+1),t+.35);tl.fromTo($$('.nudo')[i],{scale:0,transformOrigin:'50% 50%'},{scale:1,transformOrigin:'50% 50%',duration:.4,ease:'back.out(1.8)'},t-.05)});
 tl.fromTo($$('#hilo'),{strokeDasharray:'0 130',opacity:0},{strokeDasharray:'50 130',opacity:1,duration:.7,ease:'power2.inOut'},f[1]-.6);
 tl.to($$('#hilo'),{strokeDasharray:'101 130',duration:.7,ease:'power2.inOut'},f[2]-.6);

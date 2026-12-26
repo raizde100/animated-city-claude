@@ -9,8 +9,8 @@
 .s{position:absolute;white-space:nowrap;font-weight:600;letter-spacing:-0.01em;line-height:1.15}
 .agua{color:#0F86AE}
 #root{background:#9CC9D3}.v{font-size:44px}#v1{left:300px;top:112px}#v2{left:372px;top:288px}#v3{left:470px;top:470px}#v4{left:560px;top:690px}.v b{font-weight:700;color:#18323D}
-.y{left:990px;top:130px;font-size:250px;letter-spacing:-.03em}.yd{left:1004px;top:396px;font-size:62px}</style>
-<div id="root" data-composition-id="historia" data-width="1920" data-height="1080" data-duration="17.4667">
+.y{left:990px;top:130px;font-size:250px;letter-spacing:-.03em}#y3{font-size:215px;top:150px}.yd{left:1004px;top:396px;font-size:62px}</style>
+<div id="root" data-composition-id="historia" data-width="1920" data-height="1080" data-duration="14.3667">
 <div id="cam" style="position:absolute;inset:0"><svg class="lienzo" id="lienzo" viewBox="0 0 1920 1080" data-layout-ignore>
 <path id="tierra" d="M1047 1440L1042 1435L1040 1425L1044 1412L1049 1404L1049 1384L1025 1363L1005 1340L1003 1326L992 1315L987 1304L981 1298L974 1285L963 1275L961 1256L965 1238L954 1232L950 1222L952 1213L946 1204L941 1189L948 1181L954 1174L950 1163L941 1163L928 1154L926 1137L928 1127L932 1122L937 1118L930 1115L924 1108L919 1105L915 1098L908 1094L900 1095L895 1099L880 1083L880 1077L878 1070L873 1066L869 1061L873 1057L880 1053L886 1051L891 1039L891 1027L886 1012L875 1005L862 1001L853 1005L849 1008L847 1013L849 1018L849 1026L853 1038L851 1045L845 1043L838 1027L825 1013L816 1004L816 998L814 993L818 991L827 994L842 999L845 993L849 986L849 974L842 959L836 950L829 942L820 942L809 943L803 939L798 930L798 919L803 909L805 903L801 898L785 892L785 885L790 887L794 883L794 869L790 854L785 844L779 831L774 822L766 811L752 794L724 756L724 751L724 744L728 739L737 734L737 716L735 703L737 693L733 677L726 653L708 628L689 604L665 581L651 570L632 563L623 556L616 546L618 539L625 539L629 541L636 536L640 522L638 510L601 455L601 441L585 420L588 412L568 389L504 333L504 318L467 293L397 240L366 204L346 176L337 149L309 116L300 109L296 103L298 98L307 95L313 89L313 77L307 62L285 27L241 -34L223 -54L223 -68L219 -80L221 -86L228 -92L230 -101L223 -119L217 -135L217 -146L206 -175L186 -196L162 -220L155 -230L157 -242L159 -259L148 -274L-200 -260L2300 -260L2300 1500L1000 1500Z" fill="#E6B878"/>
 <path d="M2300 -260L1350 -260C1250 0 1130 200 1150 380S1010 560 1120 720S1200 1000 1330 1500L2300 1500Z" fill="#D39A58" opacity=".45"/>
@@ -28,7 +28,7 @@
 <script>
 (function(){
 const tl=gsap.timeline({paused:true});
-const D=17.4667;
+const D=14.3667;
 const $$=s=>[...document.querySelectorAll('[data-composition-id="historia"] '+s)];
 const $=s=>$$(s)[0];
 // ap: aparece enfocando · des: sale · cort: se descubre de izquierda a derecha
@@ -38,15 +38,15 @@ const cort=(s,t,d=.8)=>tl.fromTo($$(s),{clipPath:'inset(-10% 105% -20% 0%)'},{cl
 tl.fromTo($$('#cam'),{scale:5,transformOrigin:'745px 530px'},{scale:1,transformOrigin:'745px 530px',duration:1.4,ease:'expo.out'},0);
 tl.set($$('#v1, #cC, #v-chicama'),{opacity:0},0);
 tl.fromTo($$('#rios path'),{strokeWidth:3},{strokeWidth:3,duration:.1},0);
-cort('#y1',3.37);ap('#d1',3.77);
-des('#y1, #d1',7.73);cort('#y2',8.08);ap('#d2',8.48);
-des('#y2, #d2',10.64);cort('#y3',10.99);ap('#d3',11.39);
+cort('#y1',3.02);ap('#d1',3.42);
+des('#y1, #d1',7.23);cort('#y2',7.58);ap('#d2',7.98);
+des('#y2, #d2',8.93);cort('#y3',9.28);ap('#d3',9.68);
 const canal=(s,t,d)=>tl.fromTo($$(s),{strokeDasharray:'0 130',opacity:0},{strokeDasharray:'101 130',opacity:1,duration:d,ease:'power2.inOut'},t);
-canal('#cA',8.58,5.34);canal('#cB',14.78,1.1);
-tl.to($$('#cA'),{stroke:'#0F86AE',duration:.5},13.52);tl.to($$('#cB'),{stroke:'#0F86AE',duration:.5},15.68);
-tl.fromTo($$('#v-chao'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},13.52);
-tl.fromTo($$('#v-viru'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},14.06);
-tl.fromTo($$('#v-moche'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},15.68);
+canal('#cA',8.08,3.5);canal('#cB',11.86,1.1);
+tl.to($$('#cA'),{stroke:'#0F86AE',duration:.5},11.18);tl.to($$('#cB'),{stroke:'#0F86AE',duration:.5},12.76);
+tl.fromTo($$('#v-chao'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},11.18);
+tl.fromTo($$('#v-viru'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},11.56);
+tl.fromTo($$('#v-moche'),{strokeWidth:0},{strokeWidth:62,duration:.9,ease:'expo.out'},12.76);
 // el verde del valle llena el cuadro y se vuelve campo
 des('#y3, #d3, .v',D-.75,.25);
 tl.to($$('#cam'),{scale:26,transformOrigin:'692px 542px',duration:.75,ease:'power3.in'},D-.75);
